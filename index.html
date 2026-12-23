@@ -6,6 +6,7 @@
   <meta name="description" content="Corner Coffee: freshly roasted beans, handcrafted espresso drinks and a warm place to sit.">
   <title>Corner Coffee</title>
   <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -20,14 +21,14 @@
   <main id="top">
     <section class="hero">
       <div class="hero-content">
-        <p class="eyebrow">Small-batch roasted, served with care</p>
-        <h1>Your neighbourhood coffee, made slowly.</h1>
-        <p class="lead">Espresso, filter and seasonal drinks, plus fresh pastries baked every morning.</p>
-        <a href="#menu" class="button">See the menu</a>
+        <p class="eyebrow hero-enter">Small-batch roasted, served with care</p>
+        <h1 class="hero-enter">Your neighbourhood coffee, made slowly.</h1>
+        <p class="lead hero-enter">Espresso, filter and seasonal drinks, plus fresh pastries baked every morning.</p>
+        <a href="#menu" class="button hero-enter">See the menu</a>
       </div>
     </section>
 
-    <section id="menu" class="section">
+    <section id="menu" class="section" data-reveal>
       <h2>Menu</h2>
       <div class="menu-grid">
         <article class="menu-group">
@@ -59,7 +60,7 @@
       </div>
     </section>
 
-    <section id="about" class="section section-alt">
+    <section id="about" class="section section-alt" data-reveal>
       <h2>About us</h2>
       <p>
         We started Corner Coffee with one espresso machine and a simple idea: buy beans from
@@ -68,7 +69,7 @@
       </p>
     </section>
 
-    <section id="visit" class="section">
+    <section id="visit" class="section" data-reveal>
       <h2>Visit us</h2>
       <div class="visit-grid">
         <div>
